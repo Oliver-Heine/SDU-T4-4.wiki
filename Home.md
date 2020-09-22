@@ -1,1 +1,1 @@
-Welcome to the SDU-T4-4 wiki!
+Under Wiki vil gruppens logbøger findes - De vil være markeret med datoer for lettere at kunne overskue dem 
